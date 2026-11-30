@@ -84,6 +84,8 @@ npm run mock -- 1400 tcp             # mock Pixera server that validates every c
 npm run check                        # coverage: tool modules == pixera_api.json (names, types, order)
 npm run smoke                        # calls EVERY action through a real MCP client against the mock (tcp + dl)
 npm test                             # typecheck + check + smoke
+PIXERA_HOST=192.168.10.11 npm run live              # live test against a real Pixera (creates + removes a temp timeline)
+PIXERA_HOST=192.168.10.11 npm run live -- --read-only   # live test without changing anything
 npx tsx scripts/dump-scope.ts Pixera.Timelines.Layer   # print the exact API of a scope
 ```
 
